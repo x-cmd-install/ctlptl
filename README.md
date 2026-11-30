@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 1 | 0 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 0 | 1 | 0 | 0 | 0 | 0 |
-| 90d | 2026-08-31 | 1 | 6 | 0 | 1 | 0 | 0 |
-| last180d | 2026-06-02 | 3 | 12 | 0 | 2 | 0 | 0 |
-| 360d | 2025-12-04 | 8 | 29 | 0 | 7 | 1 | 0 |
-| last720d | 2024-12-09 | 15 | 44 | 0 | 14 | 1 | 60 |
+| 30d | 2026-10-31 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-01 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-01 | 1 | 6 | 0 | 1 | 0 | 7 |
+| last180d | 2026-06-03 | 3 | 11 | 0 | 1 | 0 | 14 |
+| 360d | 2025-12-05 | 8 | 29 | 0 | 7 | 1 | 37 |
+| last720d | 2024-12-10 | 15 | 44 | 0 | 14 | 1 | 60 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for ctlptl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:23:42Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:32:26Z._
