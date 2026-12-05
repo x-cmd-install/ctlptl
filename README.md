@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 737 · **Forks**: 48 · **Open issues**: 104 · **Contributors**: 28
+- **Stars**: 736 · **Forks**: 48 · **Open issues**: 104 · **Contributors**: 28
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-05 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-05 | 1 | 5 | 0 | 1 | 0 | 7 |
-| last180d | 2026-06-07 | 2 | 11 | 0 | 1 | 0 | 14 |
-| 360d | 2025-12-09 | 8 | 29 | 0 | 7 | 1 | 37 |
-| last720d | 2024-12-14 | 15 | 44 | 0 | 14 | 1 | 60 |
+| 30d | 2026-11-05 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last60d | 2026-10-06 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-06 | 1 | 5 | 0 | 1 | 0 | 7 |
+| last180d | 2026-06-08 | 2 | 11 | 0 | 1 | 0 | 14 |
+| 360d | 2025-12-10 | 8 | 29 | 0 | 7 | 1 | 37 |
+| last720d | 2024-12-15 | 15 | 44 | 0 | 14 | 1 | 60 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for ctlptl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:26:08Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:40:45Z._
