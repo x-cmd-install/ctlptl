@@ -82,6 +82,17 @@
     - shaw@vranix.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: ctlptl
+  visiblename: ctlptl
+  version: 0.9.6
+  origversion: null
+  status: newest
+  summary: CLI for declaratively setting up local Kubernetes clusters
+  maintainers:
+    - shaw@vranix.com
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: ctlptl
   visiblename: ctlptl
