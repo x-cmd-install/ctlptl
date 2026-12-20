@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 0 | 1 | 0 | 0 | 0 | 1 |
-| 90d | 2026-09-20 | 0 | 1 | 0 | 0 | 0 | 1 |
-| last180d | 2026-06-22 | 2 | 11 | 0 | 1 | 0 | 14 |
-| 360d | 2025-12-24 | 7 | 27 | 0 | 7 | 1 | 34 |
-| last720d | 2024-12-29 | 14 | 42 | 0 | 14 | 1 | 57 |
+| 30d | 2026-11-20 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 0 | 1 | 0 | 0 | 0 | 1 |
+| 90d | 2026-09-21 | 0 | 1 | 0 | 0 | 0 | 1 |
+| last180d | 2026-06-23 | 2 | 11 | 0 | 1 | 0 | 14 |
+| 360d | 2025-12-25 | 7 | 27 | 0 | 7 | 1 | 34 |
+| last720d | 2024-12-30 | 14 | 42 | 0 | 14 | 1 | 57 |
 
 ## Release assets
 
@@ -75,6 +75,16 @@ Lowest-scoring checks:
 | [ctlptl.0.9.6.mac.x86_64.tar.gz](https://github.com/tilt-dev/ctlptl/releases/download/v0.9.6/ctlptl.0.9.6.mac.x86_64.tar.gz) | 16.6 MiB | `native/linux/x64` |
 | [ctlptl.0.9.6.windows.x86_64.zip](https://github.com/tilt-dev/ctlptl/releases/download/v0.9.6/ctlptl.0.9.6.windows.x86_64.zip) | 16.8 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **11** distros on [repology.org](https://repology.org/project/ctlptl). **4** are ✅ on the latest upstream release, **6** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.9.6` | ✅ latest |
+| Nix unstable | `0.9.6` | ✅ latest |
+| openSUSE Tumbleweed | `0.9.6` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for ctlptl lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ctlptl` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -84,4 +94,4 @@ Install metadata for ctlptl lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:03:57Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:48:50Z._
